@@ -1,21 +1,9 @@
-wip
+wipp
 
 ♡ ᵎ𐔌՞ ܸ.ˬ.ܸ՞𐦯ᵎ ໒꒱
 
-
 <p align="center">
-  <a href="https://jymie.atabook.org/" target="_blank">
-    <span style="
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 65px;
-      height: 65px;
-      background-color: #F5A3F5;
-      border-radius: 15px;
-      color: #BEFFEB;
-      font-size: 20px;
-      font-weight: bold;
-    ">Ata</span>
+  <a href="https://jymie.atabook.org/">
+    <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=800&size=18&duration=1&pause=999999&color=BEFFEB&background=F5A3F5&center=true&vCenter=true&repeat=false&width=75&height=35&lines=Ata" alt="Ata">
   </a>
 </p>
